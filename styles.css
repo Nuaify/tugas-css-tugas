@@ -1,0 +1,125 @@
+body {
+    background-color: rgb(24, 24, 26);
+    margin: 0;
+}
+
+header {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar {
+    background-color: #6168a3;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.navbar a {
+    font-family: 'Poppins';
+    color: rgb(234, 234, 234);
+    text-decoration: none;
+    align-content: center;
+    font-size: 18px;
+    transition: color 0.4 cubic-bezier(0.5), 0.4 cubic-bezier(0.5);
+}
+
+.navbar a:hover {
+    color:rgb(196, 209, 200)
+}
+
+.articles {
+    display: flex;
+    gap: 45px;
+    flex-wrap: wrap;
+    padding-block: 60px;
+    padding-inline: 80px;
+    justify-content: center;
+    row-gap: 50px;
+    color: aliceblue;
+    font-family: 'Poppins';
+    font-weight: 200;
+}
+
+.articles h1 {
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    font-family: 'Poppins';
+    font-weight: 500;
+}
+
+/* article classificator */
+
+.boxarticle {
+    display: flex;
+    flex-direction: column;
+    background-color: #1b1b1d;
+    font-family: 'Poppins';
+    text-decoration: none;
+    width: 100%;
+    border-radius: 15px;
+    border: solid;
+    border-color: #232325;
+    padding-inline: 30px;
+    padding-block: 15px;
+    text-align: center;
+    align-items: center;
+}
+
+.image img {
+    border-radius: 15px;
+    max-width: 400px;
+}
+
+.image {
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.image:hover {
+    transform: scale(1.03);
+    filter: brightness(70%);
+}
+
+/* button */
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #6168a3;
+    max-width: 165px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-inline: 25px;
+    border: solid;
+    border-color: #6168a3;
+    border-width: 2.5px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.button:hover {
+    background-color: rgb(27, 27, 29);
+    color: #6168a3;
+}
+
+.button p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* article classificator */
+
+footer {
+    margin-block: 50px;
+    font-family: 'Poppins';
+    display: flex;
+    color: #ffffff;
+    justify-content: center;
+}
